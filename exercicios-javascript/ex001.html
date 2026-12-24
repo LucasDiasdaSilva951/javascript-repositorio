@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <style>
+        body {
+            background-color: rgb(19, 78, 78);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bolder;
+            text-align: justify;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cadastro de Usuário</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione quod, sed beatae animi pariatur fugit amet laboriosam corporis id doloribus molestiae nesciunt non doloremque inventore labore veniam dolor consequuntur ducimus! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus cumque reprehenderit consequuntur error molestiae repudiandae, necessitatibus consectetur accusantium, corrupti, qui harum. Ratione, impedit ullam. Ducimus quia cupiditate consectetur tempora fugiat. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum similique voluptatum amet, illo odio quasi molestias reprehenderit asperiores suscipit! Nihil minus quidem accusantium libero, recusandae consequatur laborum explicabo minima deserunt. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos error laborum voluptas, consequuntur suscipit accusantium omnis beatae, minus debitis, nulla animi delectus? Aliquid consectetur placeat non aut adipisci, fugit quaerat?</p>
+
+    <script>
+        window.alert('Seja bem vindo ao Cadastro de Usuários!')
+        var nome = window.prompt('Qual o seu nome?')
+        nome = String(nome)
+        var idade = window.prompt('Qual a sua idade?')
+        idade = Number(idade)
+        var gosta_ou_nao_de_programação = window.confirm('Gosta de Programação?')
+        gosta_ou_nao_de_programação = Boolean(gosta_ou_nao_de_programação)
+        window.alert('Cadastro realizado!' + '\nOlá, ' + nome + '\nA sua idade é de ' + idade +  '\nGosta de programação? ' + gosta_ou_nao_de_programação +
+        '\nObrigado por participar!'
+        )
+    </script>
+</body>
+</html>
