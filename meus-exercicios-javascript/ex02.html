@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e especificações de um computador</title>
+    <style>
+        body {
+            background-color: rgb(176, 212, 212);
+            color: rgb(66, 30, 30);
+            padding: 15px;
+            font: 25px Arial;
+        }
+
+        h1 {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <H1>Cadastro e Especificação de um computador</H1>
+
+    <script>
+        var marca_pc = window.prompt('Qual a marca do seu computador? ').toLocaleUpperCase()
+        var modelo_pc = prompt('Qual o modelo do seu computador? ').toLocaleUpperCase()
+        var ano_fabricacao_pc = Number.parseInt(window.prompt('Qual o ano de fabricação do seu computador? '))
+        var preco_pc = Number(prompt('Qual o preço do seu computador? '))
+        var possui_ou_nao_pdevideo_dedicada = window.confirm('O seu computador possui placa de vídeo dedicada? ')
+        var q_mem_RAM = Number(window.prompt('O seu computador tem quanto de memória RAM? (em GB) '))
+        document.write(`<h1>Ficha Técnica do Computador Marca ${marca_pc}:</h1><br><strong>Marca do PC: </strong>${marca_pc}.<br><strong>Modelo do PC: </strong>${modelo_pc}.<br><strong>Caracteres do modelo do PC: </strong>${modelo_pc.length + ' caracteres'}.<br><strong>Ano de fabricação do PC: </strong>${ano_fabricacao_pc}.<br><strong>Preço do PC formatado: </strong>${preco_pc.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})}.<br><strong>Preço do PC com duas casas decimais: </strong>${preco_pc.toFixed(2)}.<br><strong>Placa de vídeo do PC dedicada: </strong>${possui_ou_nao_pdevideo_dedicada + '.'}<br><strong>Memória RAM do PC: </strong>${q_mem_RAM + ' GB.'}`)
+    </script>    
+</body>
+</html>
