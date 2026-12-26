@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e Ficha técnica de um animal de estimação</title>
+    <style>
+        body {
+            background-color: rgb(202, 195, 195);
+            font: 25px Arial;
+            padding: 15px;
+        }
+
+        h1 {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        var nome_animal = String(prompt('Nome do seu animal: ')).toUpperCase()
+        
+        var especie_animal = String(prompt('Espécie do seu animal: ')).toUpperCase()
+
+        var raça_animal = String(prompt('Raça do seu animal: ')).toUpperCase()
+        
+        var idade_animal = Number.parseInt(prompt('Idade do seu animal: '))
+        
+        var peso_animal = Number.parseFloat(prompt('Peso do seu animal: (em KG) ')).toFixed(2)
+
+        var responsável = String(prompt('Responsável pelo animal: ')).toUpperCase()
+        
+        var castrado_ou_nao = confirm('O seu animal é castrado? ')
+        
+        if (castrado_ou_nao == true) {
+            var castrado_ou_nao = 'Sim, é castrado!'
+        } else {
+            var castrado_ou_nao = 'Não, não é castrado.'
+        }
+
+        var comida_favorita = String(prompt('Comida favorita do seu animal: ')).toUpperCase()
+
+        document.write(`<h1>Ficha Cadastral do Animal ${nome_animal}</h1><br><p><strong>Nome: </strong>${nome_animal}.<br><strong>Espécie: </strong>${especie_animal}.<br><strong>Raça: </strong>${raça_animal}.<br><strong>Quantidade de caracteres do nome do animal ${nome_animal}: </strong>${nome_animal.length + ' caracteres.'}<br><strong>Idade: </strong>${idade_animal + ' anos.'}<br><strong>Peso: </strong>${peso_animal + "kg."}<br><strong>É castrado? </strong>${castrado_ou_nao}<br><strong>Comida favorita: </strong>${comida_favorita}.</p>`)
+    </script>
+</body>
+</html>
