@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de notas de um aluno</title>
+    <style>
+        body {
+            background-color: burlywood;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        var soma_notas = 0
+        var media = 0
+        while (true) {
+            var nome_aluno = prompt('Qual o nome do aluno? ')
+
+            if (nome_aluno == null || nome_aluno.length < 3) {
+                alert('Nome inválido. Digite um nome que não esteja vazio e que não possua menos que 3 caracteres.')
+                continue
+           } else {
+                break
+           }
+        }
+        
+    
+        while (true) {
+            var nota1 = Number(prompt('Nota da primeira prova: '))
+            if (nota1 <= 10 && nota1 >= 0)   {
+                alert('Nota válida! Pode prosseguir com o cadastro de notas!')
+                soma_notas += nota1
+                break
+            } else if (nota1 > 10 || nota1 < 0 ) {
+                alert('Nota inválida! Digite uma nota entre 0 e 10!')
+                continue
+            }
+        }
+    
+        while (true) {
+            var nota2 = Number(prompt('Nota da segunda prova: '))
+            if (nota2 <= 10 && nota2 >= 0)   {
+                alert('Nota válida! Pode prosseguir com o cadastro de notas!')
+                soma_notas += nota2
+                break
+            } else if (nota2 > 10 || nota2 < 0) {
+                alert('Nota inválida! Digite uma nota entre 0 e 10!')
+                continue
+            }  
+        }
+        
+        while (true) {
+            var nota3 = Number(prompt('Nota da terceira prova: '))
+            if (nota3 <= 10 && nota3 >= 0)   {
+                alert('Nota válida! Pode prosseguir com o cadastro de notas!')
+                soma_notas += nota3
+                break
+            } else if (nota3 > 10 || nota3 < 0){
+                alert('Nota inválida! Digite uma nota entre 0 e 10 e que não esteja vazia!')
+                continue
+            }
+        }
+
+        media = soma_notas / 3
+
+        if (10 >= media && media >= 7) {
+           alert(`Parabéns ${nome_aluno.toUpperCase()}, você foi APROVADO!\nA sua média foi de ${String(media.toFixed(1)).replace('.', ',')}.`) 
+        } else if (7 > media && media >= 6) {
+           alert(`Aluno ${nome_aluno.toUpperCase()}, você está EM RECUPERAÇÃO!\nA sua média foi de ${String(media.toFixed(1)).replace('.', ',')}.`)  
+        } else if (6 > media && media >= 0) {
+            alert(`Infelizmente ${nome_aluno.toUpperCase()}, você foi REPROVADO!\nA sua média foi de ${String(media.toFixed(1)).replace('.', ',')}.`) 
+        }
+    </script>
+</body>
+</html>
