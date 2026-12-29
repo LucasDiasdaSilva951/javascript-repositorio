@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de dois números</title>
+    <style>
+        body {
+            background-color: azure;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        p {
+            font-weight: bold;
+            font-size: 30px;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        var n1 = Number(prompt('Primeiro número: '))
+        var n2 = Number(prompt('Segundo número: '))
+
+        var resultado = n1
+
+        document.write(`<h1>OPERADORES ARITMÉTICOS</h1><p>A soma de ${n1} + ${n2} é ${n1 + n2}.<br>A subtração de ${n1} - ${n2} é ${n1 - n2}.<br>A multiplicação de ${n1} x ${n2} é ${n1 * n2}.<br>A divisão de ${n1} / ${n2} é ${n1 / n2}.<br>O resto da divisão de ${n1} % ${n2} é ${n1 % n2}.<br>A potenciação de ${n1} ** ${n2} é ${n1 ** n2}.</p>`)
+
+        document.write(`<h1>OPERADORES DE ATRIBUIÇÃO</h1><p>RESULTADO INICIAL: ${resultado}.</p>`)
+        
+        resultado += n2
+
+        document.write(`<p>RESULTADO 2: ${resultado}.</p>`)
+
+        resultado -= 5
+
+        document.write(`<p>RESULTADO 3: ${resultado}.</p>`)
+
+        resultado *= 2
+
+        document.write(`<p>RESULTADO 3: ${resultado}.</p>`)
+
+        resultado /= 3
+
+        document.write(`<p>RESULTADO 4: ${resultado.toFixed(2)}</p>`)
+
+        resultado **= 2
+
+        document.write(`<p>RESULTADO 5: ${resultado.toFixed(2)}</p>`)
+
+        resultado %= 4
+
+        document.write(`<p>RESULTADO 6: ${resultado.toFixed(2)}</p>`)
+
+        document.write(`<h1>OPERADORES RELACIONAIS</h1><p>${n1} > 10? ${n1 > 10}<br>${n2} < 50? ${n2 < 50}<br>${n2} == ${n2}? ${n1 == n2}<br>${n1} != 0? ${n1 != 0}<br>${n2} >= 100? ${n2 >= 100}<br>${n1}<= ${n2}? ${n1 <= n2}</p>`)
+
+        document.write(`<h1>OPERADORES LÓGICOS</h1><p>${n1} > 0 && ${n2} > 0? ${n1 > 0 && n2 > 0}<br>${n1} > 10 || ${n2} > 10? ${n1 > 10 || n2 > 10}<br>${n1} != 0 && ${n2} != 0? ${n1 != 0 && n2 != 0}<br>${n1} < 100 || ${n2} < 100? ${n1 < 100 || n2 < 100}<br>${n1} < 0 && ${n2} < 0? ${n1 < 0 && n2 < 0}</p>`)
+
+        document.write(`<h1>OPERADOR TERNÁRIO</h1><p>${n1} É PAR OU ÍMPAR? ${n1 % 2 == 0?'É PAR!': 'É ÍMPAR!'}<br>${n2} É POSITIVO OU NEGATIVO? ${n2 > 0?'É POSITIVO!':'É NEGATIVO!'}<br>${n1} É MAIOR QUE (>) ${n2}? ${n1 > n2?`MAIOR NÚMERO: ${n1}.`:`MAIOR NÚMERO: ${n2}.`}<br>${n1} É IGUAL A ${n2}? ${n1 == n2?`OS VALORES ${n1} E ${n2} SÃO IGUAIS.`:`OS VALORES ${n1} E ${n2} SÃO DIFERENTES.`}</p>`)
+    </script>
+</body>
+</html>
